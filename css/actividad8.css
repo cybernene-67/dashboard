@@ -1,0 +1,29 @@
+h1{
+    color: rgb(133, 0, 133);
+  text-align: center;
+  border: 1px solid rgb(0, 0, 0);
+  box-shadow: 10px 5px 5px red;
+}
+.honk-uniquifier {
+  font-family: "Honk", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "MORF" 15,
+    "SHLN" 50;
+}
+.shrikhand-regular {
+  font-family: "Shrikhand", serif; 
+  font-weight: 400;
+  font-style: italic;
+}
+body {
+  background-color: antiquewhite;
+  background-image: url(../img/Sin\ título.png);
+}
+a:hover {
+
+  border: 1px solid black;
+
+}
