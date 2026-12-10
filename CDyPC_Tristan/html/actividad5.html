@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Actividad 5</title>
+    <meta charset="UTF-8" />
+    <style>
+        .body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #3d3d3d;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .table {
+            background-color: white;
+            border-collapse: collapse;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            width: 90%;
+            max-width: 1000px;
+        }
+
+        caption {
+            background-color: #000000;
+            color: white;
+            padding: 15px;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        .th {
+            background-color: #34495e;
+            color: white;
+            font-weight: bold;
+        }
+
+        th[scope="row"] {
+            background-color: #3498db;
+            color: white;
+        }
+
+        td[colspan="5"] {
+            background-color: #810af0;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="body">
+    <table border="1" class="table">
+        <caption class="caption">Mi horario</caption>
+        <tr>
+            <th>Hora</th>
+            <th>Lunes</th>
+            <th>Martes</th>
+            <th>Miercoles</th>
+            <th>Jueves</th>
+            <th>Viernes</th>
+        </tr>
+        <tr>
+            <th scope="row">08:15 - 09:15</th>
+            <td rowspan="2">Lengua</td>
+            <td>Lengua</td>
+            <td>Ingles</td>
+            <td>Filosofia</td>
+            <td>Ingles</td>
+        </tr>
+        <tr>
+            <th scope="row">09:15 - 10:15</th>
+            <td>Taller/td>
+            <td>Lengua</td>
+            <td>FyQ</td>
+            <td>FyQ</td>
+        </tr>
+        <tr>
+            <th scope="row">10:15 - 11:15</th>
+            <td>FyQ</td>
+            <td>Tecnologia</td>
+            <td>PTV</td>
+            <td>CDyPD</td>
+            <td>Tecnologia</td>
+        </tr>
+        
+        <tr>
+            <th scope="row">11:15 - 11:45</th>
+            <td colspan="5">Recreo</td>
+        </tr>
+        <tr>
+            <th scope="row">11:45 - 12:45</th>
+            <td>Matematicas</td>
+            <td>Matematicas</td>
+            <td>FyQ</td>
+            <td>Lengua</td>
+            <td>Matematicas</td>
+        </tr>
+        <tr>
+            <th scope="row">12:45 - 13:45</th>
+            <td>Ingles</td>
+            <td>EF</td>
+            <td>Taller</td>
+            <td>Matematicas</td>
+            <td>Filosofia</td>
+        </tr>
+          <tr>
+            <th scope="row">13:45 - 14:45</th>
+            <td>CDyPD</td>
+            <td>Ingles</td>
+            <td>Tecnologia</td>
+            <td>Tecnologia</td>
+            <td>EF</td>
+        </tr>
+    </table>
+</body>
