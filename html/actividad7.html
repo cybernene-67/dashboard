@@ -1,34 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulario</title>
+    <title>Reserva de viaje de fin de curso</title>
 </head>
 <body>
-    <form action="" method="post" target="_self">
+    <form method="post">
         <fieldset>
-            <legend>Registrarse</legend>
-        <label for="">Nombre:</label>
-        <input type="text" name="nombre" id="" placeholder="Introduce tu nombre..." required><br>
+            <legend>Datos personales</legend>
 
-        <label for="">Telefono:</label>
-        <input type="tel" name="numero" id="" placeholder="Introduce tu numero..." required><br>
+            <label>Nombre</label>
+            <input type="text" name="nombre" placeholder="Introduce tu nombre completo..." required>
 
+            <label>Correo electronico</label>
+            <input type="email" name="email" placeholder="Introduce tu correo electronico..." required>
 
-        <label for="">Email:</label>
-        <input type="email" name="correo" id="" placeholder="Imtroduce tu email..."><br>
+            <label>Telefono</label>
+            <input type="tel" name="telefono" placeholder="Introduce tu telefono..." required>
 
-        <label for="">Fecha de nacimiento:</label>
-        <input type="date" name="bday" id=""><br>
-
-        
-        <label type="select" for=""></label>
-
-        <input type="reset" value="Resetear">
-        <input type="submit" value="Enviar">
+            <label>Fecha de nacimiento</label>
+            <input type="date" name="fecha-nacimiento" required>
         </fieldset>
-    </form>
 
+        <fieldset>
+            <legend>Reserva del viaje</legend>
+
+            <label>Destino</label>
+            <select name="destino" required>
+                <option value="">Selecciona un destino</option>
+                <option value="roma">Roma</option>
+                <option value="paris">Paris</option>
+                <option value="londres">Londres</option>
+                <option value="berlin">Berlin</option>
+            </select>
+
+            <label>Tipo de alojamiento</label>
+            <label><input type="radio" name="alojamiento" value="hotel" checked> Hotel</label>
+            <label><input type="radio" name="alojamiento" value="apartamento"> Apartamento</label>
+            <label><input type="radio" name="alojamiento" value="albergue"> Albergue</label>
+
+            <label>
+                <input type="checkbox" name="acompanante"> ¿Viajara con acompanante?
+            </label>
+
+            <label>Nombre del acompanante</label>
+            <input type="text" name="nombre-acompañante" placeholder="Escribe el nombre de tu acompanante">
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferencias y comentarios</legend>
+
+            <label>Color identificativo de su maleta</label>
+            <input type="color" name="colorMaleta" value="#ff0000">
+
+            <label>Hora preferida de salida</label>
+            <input type="time" name="horaSalida">
+
+            <label>Autorizacion de viaje (opcional)</label>
+            <input type="file" name="autorizacion" accept=".pdf,.jpg,.jpeg,.png">
+
+            <label>Peticiones de visita</label>
+            <textarea name="comentarios" placeholder="Escribe aqui sus peticiones de visita..."></textarea>
+        </fieldset>
+
+        <input type="reset" value="Restablecer">
+        <input type="submit" value="Enviar">
+    </form>
 </body>
 </html>
